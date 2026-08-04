@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Teachers:ital,wght@0,400..800;1,400..800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Teachers", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  flex-flow: row wrap;
+  height: 100px;
+  background: rgb(134, 4, 4);
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+}
+
+.logo {
+  flex: 20%;
+  margin-left: 10%;
+  text-align: left;
+}
+
+.logo h1 {
+  font-family: "Bebas Neue", sans-serif;
+  color: antiquewhite;
+  font-size: 50px;
+}
+
+.menu {
+  flex: 70%;
+  text-align: right;
+  padding: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: antiquewhite;
+  font-size: 20px;
+  padding: 20px 16px;
+}
+
+.menu a:hover {
+  color: bisque;
+  border-bottom: 4px solid rgb(187, 109, 14);
+}
+
+#botao {
+  background: bisque;
+  padding: 10px 25px;
+  color: rgb(134, 4, 4);
+  border-radius: 5px;
+  margin-right: 10%;
+  margin-left: 5%;
+}
+
+#botao:hover {
+  border: none;
+  background: rgb(187, 109, 14);
+  color: antiquewhite;
+}
