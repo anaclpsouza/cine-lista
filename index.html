@@ -1,13 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Um site de registro e resenhas de filmes">
-    <meta name="keywords" content="Movie, Filmes, Resenha">
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Um site de registro e resenhas de filmes" />
+    <meta name="keywords" content="Movie, Filmes, Resenha" />
+    <link rel="stylesheet" href="css/style.css" />
     <title>Cine Lista</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Cine Lista</h1>
+      </div>
+      <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">WatchList</a>
+        <a href="#movies-grid">Resenhas</a>
+        <a id="botao" href="#" onclick="abrirModal(); return false;">Adicionar Filme</a>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="headline">
+        <h2 style="letter-spacing: 15px">pegue sua pipoca e</h2>
+        <h2 style="font-size: 80px">Registre seus filmes</h2>
+        <p>
+          Um site para que você registre seus filmes assistidos, junto com suas
+          resenhas. Crie WatchLists para salvar aqueles que deseja ver
+          futuramente!
+        </p>
+        <a href="#" class="add-btn" onclick="abrirModal(); return false;">Comece agora!</a>
+      </div>
+      <div class="img-headline">
+        <img style="max-width: 90%" src="img/img.png" />
+      </div>
+    </header>
+
+    <section>
+      <h2>Meus filmes</h2>
+      <h3>Visualize seus filmes adicionados e suas resenhas</h3>
+      <div class="movies" id="movies-grid">
+        <!-- Cards adicionados pelo usuário aparecem aqui -->
+      </div>
+    </section>
+
+    <!-- Modal nativo para adicionar filme -->
+    <dialog id="modal-filme">
+      <h2>Adicionar Filme</h2>
+      <form id="form-filme" onsubmit="adicionarCard(event)">
+        <label for="titulo">Nome do Filme</label>
+        <input id="titulo" type="text" placeholder="Ex: Interestelar" required />
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="3" placeholder="Sobre o filme..." required></textarea>
+
+        <label for="titulo-resenha">Título da Resenha</label>
+        <input id="titulo-resenha" type="text" placeholder="Ex: Uma obra-prima!" required />
+
+        <label for="resenha">Resenha</label>
+        <textarea id="resenha" rows="4" placeholder="Escreva sua resenha..." required></textarea>
+
+        <div class="modal-acoes">
+          <button type="button" class="btn-cancelar" onclick="fecharModal()">Cancelar</button>
+          <button type="submit" class="btn-salvar">Adicionar ✓</button>
+        </div>
+      </form>
+    </dialog>
+
+    <footer>
+      <div class="logo-rodape">
+        <h1 class="logo-footer">Cine Lista</h1>
+        <p style="color:white">Um site para amantes de filmes</p>
+      </div>
+      <b style="color:white;">&copy; Todos os direitos reservados.</b>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
 </html>
