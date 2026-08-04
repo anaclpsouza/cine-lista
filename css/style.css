@@ -19,6 +19,7 @@ body {
   align-items: center;
   position: fixed;
   width: 100%;
+  z-index: 100;
 }
 
 .logo {
@@ -145,12 +146,14 @@ section > h3 {
 
 .card {
   display: inline-block;
-  width: 30%;
+  width: 20vw;
   padding: 20px;
   margin: 1%;
   border: 1px solid #860404;
   border-radius: 10px;
   cursor: pointer;
+  vertical-align: top;
+  position: relative;
 }
 
 .card img {
@@ -179,20 +182,126 @@ section > h3 {
   display: block;
 }
 
-footer{
-    margin-top:100px;
-    height: 400px;
-    background-image:linear-gradient(180deg,#ad0707,#860404,#1b1b1b);
-    text-align:center;
-    border-top:5px solid #bb6d0e;
+/* ===== Botão excluir ===== */
+.btn-excluir {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #860404;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 10;
 }
 
-.logo-rodape{
-    padding:100px;
+.card:hover .btn-excluir {
+  opacity: 1;
+  color: white;
 }
 
-.logo-footer{
-    font-family: "Bebas Neue", sans-serif;
-    color:white;
-    font-size:34px;
+/* ===== Modal  ===== */
+dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 32px;
+  max-width: 460px;
+  width: 90%;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+dialog h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 30px;
+  color: #860404;
+  margin: 0 0 18px 0;
+}
+
+dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+dialog label {
+  font-weight: 700;
+  font-size: 13px;
+  color: #555;
+  text-transform: uppercase;
+}
+
+dialog input,
+dialog textarea {
+  padding: 9px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 7px;
+  font-family: "Teachers", sans-serif;
+  font-size: 15px;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+dialog input:focus,
+dialog textarea:focus {
+  border-color: #860404;
+}
+
+.modal-acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-cancelar {
+  flex: 1;
+  padding: 11px;
+  border: 1.5px solid #ccc;
+  border-radius: 7px;
+  background: white;
+  font-family: "Teachers", sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-cancelar:hover {
+  background: #f0f0f0;
+}
+
+.btn-salvar {
+  flex: 2;
+  padding: 11px;
+  border: none;
+  border-radius: 7px;
+  background: #860404;
+  color: white;
+  font-family: "Teachers", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-salvar:hover {
+  background: #bb6d0e;
+}
+
+footer {
+  margin-top: 100px;
+  height: 400px;
+  background-image: linear-gradient(180deg, #ad0707, #860404, #1b1b1b);
+  text-align: center;
+  border-top: 5px solid #bb6d0e;
+}
+
+.logo-rodape {
+  padding: 100px;
+}
+
+.logo-footer {
+  font-family: "Bebas Neue", sans-serif;
+  color: white;
+  font-size: 34px;
 }
