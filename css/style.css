@@ -104,7 +104,7 @@ body {
 }
 
 .add-btn:hover {
-  background: rgb(187, 109, 14);
+  background: #bb6d0e;
   color: antiquewhite;
 }
 
@@ -112,4 +112,69 @@ body {
   margin-right: 10%;
   flex: 40%;
   text-align: center;
+}
+
+section {
+  display: inline-block;
+  margin-left: 5%;
+  margin-right: 5%;
+  padding: 5%;
+  text-align: left;
+}
+
+section h2 {
+  width: 100%;
+  font-size: 50px;
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  color: #860404;
+}
+
+section > h3 {
+  width: 100%;
+  font-size: 25px;
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  color: rgb(63, 63, 63);
+}
+
+.movies {
+  display: inline-block;
+  margin-top: 5%;
+}
+
+.card {
+  display: inline-block;
+  width: 30%;
+  padding: 20px;
+  margin: 1%;
+  border: 1px solid #860404;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card img {
+  max-width: 40px;
+}
+
+.movie-review {
+  display: none;
+}
+
+.card:hover {
+  background: #bb6d0e;
+  color: white;
+  padding: 40px;
+}
+
+.card:hover img {
+  display: none;
+}
+
+.card:hover .movie-content {
+  display: none;
+}
+
+.card:hover .movie-review {
+  display: block;
 }
