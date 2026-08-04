@@ -135,7 +135,7 @@ section > h3 {
   font-size: 25px;
   margin: 0;
   font-family: "Bebas Neue", sans-serif;
-  color: rgb(63, 63, 63);
+  color: #3f3f3f;
 }
 
 .movies {
@@ -177,4 +177,22 @@ section > h3 {
 
 .card:hover .movie-review {
   display: block;
+}
+
+footer{
+    margin-top:100px;
+    height: 400px;
+    background-image:linear-gradient(180deg,#ad0707,#860404,#1b1b1b);
+    text-align:center;
+    border-top:5px solid #bb6d0e;
+}
+
+.logo-rodape{
+    padding:100px;
+}
+
+.logo-footer{
+    font-family: "Bebas Neue", sans-serif;
+    color:white;
+    font-size:34px;
 }
